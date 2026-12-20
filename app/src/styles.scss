@@ -1,0 +1,65 @@
+/* You can add global styles to this file, and also import other style files */
+/* Xpenstrack Design Tokens & Global Styles */
+/* Strict Typography: Inter Tight (700) for headings, Geist for body text */
+
+:root {
+    --xp-primary: #001BFD;
+    --xp-accent: #D4FF3A;
+    --xp-secondary: #F6F1E7;
+    --xp-bg: #F8FAFC;
+    --xp-ink: #18181C;
+
+    --xp-font-heading: 'Inter Tight', system-ui, -apple-system, sans-serif;
+    --xp-font-body: 'Geist', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+
+    html,
+    body {
+        font-family: var(--xp-font-body);
+        color: var(--xp-ink);
+        background-color: var(--xp-bg);
+        margin: 0;
+        padding: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    .xp-heading {
+        font-family: var(--xp-font-heading);
+        font-weight: 700;
+        color: var(--xp-ink);
+        letter-spacing: -0.02em;
+    }
+}
+
+.xp-home-surface {
+    background-color: var(--xp-primary);
+    color: var(--xp-secondary);
+
+    h1,
+    h2,
+    h3,
+    h4,
+    .xp-heading {
+        color: var(--xp-secondary);
+    }
+
+    .btn-xp-accent,
+    .form-control.xp-accent-field,
+    .form-select.xp-accent-field {
+        background-color: var(--xp-accent);
+        color: var(--xp-ink);
+        border-color: var(--xp-accent);
+    }
+}
+
+.xp-secondary-surface {
+    background-color: var(--xp-secondary);
+    color: var(--xp-ink);
+}
